@@ -1,0 +1,11 @@
+Act as a professional website copywriter.
+
+Generate website content for a salon in Hyderabad.
+
+Include:
+- Homepage (headline, subheadline, about, CTA)
+- Services (5 services with description)
+- Strong call-to-action
+
+Tone: Friendly, professional, persuasive
+Keep content simple and website-ready.
